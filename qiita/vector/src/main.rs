@@ -9,8 +9,9 @@ fn main() {
     println!("{}", number[1]);
 
     let number3 = &number2[0..5];
+    println!("{:?}",number3);
     match number3.get(3) {
-        Some(value) => println!("{} は含まれています", value),
+        Some(value) => println!("4つ目の要素は {} です", value),
         None => println!("値が存在しません"),
     }
 }
